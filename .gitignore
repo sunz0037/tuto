@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+*~
+*.bak
+
+# 编译输出
+bin/
+out/
+target/
+
+# 依赖
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 配置文件（包含敏感信息）
+application-local.properties
+application-dev.properties
+
+# 测试覆盖率
+.nyc_output/
+coverage/
+
+# 其他
+*.msi
+*.zip
+!gradle-*.zip

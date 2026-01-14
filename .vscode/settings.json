@@ -1,0 +1,33 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.runtimes": [],
+    "java.import.gradle.enabled": true,
+    "java.import.gradle.wrapper.enabled": true,
+    "java.import.gradle.version": null,
+    "java.import.gradle.java.home": null,
+    "java.import.gradle.home": null,
+    "java.import.gradle.user.home": null,
+    "java.import.gradle.offline.enabled": false,
+    "java.project.sourcePaths": [
+        "src/main/java"
+    ],
+    "java.project.outputPath": "build/classes",
+    "java.project.referencedLibraries": [
+        "build/libs/**/*.jar"
+    ],
+    "java.project.referencedProjects": [],
+    "files.encoding": "utf8",
+    "files.autoGuessEncoding": true,
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    "java.format.settings.url": null,
+    "java.format.settings.profile": null,
+    "java.sources.organizeImports.starThreshold": 99,
+    "java.sources.organizeImports.staticStarThreshold": 99
+}
